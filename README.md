@@ -5,7 +5,7 @@ This is a malicious script that, after execution, locks the system desktop and r
 First, download the Locky.py file from my GitHub page. In the second step, you need to run your cmd with Run as administrator mode. Make sure it is in this mode, otherwise it will not work. In the next step, you need to go to the path where the Locky.py file is located. After that, you need to have Python installed on your operating system, and then enter the following commands in the same file path.
 
 ```
-pip install pyinstaller
+pip install pyinstaller PySide6
 ```
 ```
 pyinstaller --noconfirm --onefile --windowed --uac-admin --name="SystemLock" Locky.py
