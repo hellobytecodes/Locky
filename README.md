@@ -16,3 +16,4 @@ In the SystemLock section, you need to enter the name of your program and then p
 After completing a file with the same name you have chosen with the .exe extension, it gives you the tool to send it to the victim, and the victim must run it in Run as administrator mode. If the victim does not run it in this mode and double-clicks on the file, there is no need to worry, the program itself will take Administrator access to run it (:
 
 # A screenshot of how the program works
+![Lock Screen Preview](Locky.png)
