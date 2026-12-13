@@ -1,1 +1,18 @@
-# Locky
+# Description
+This is a malicious script that, once executed, locks the system desktop and stays locked until the target enters the password. Of course, I should mention that in some cases it is defined to go to the Windows Task Scheduler and run again every time the system is restarted, but I do not guarantee that this will work on all systems. 🤝
+I tested it myself on Windows 10 and it worked. Of course, the part that runs again if the system is restarted and boots up again did not work. I said that I do not guarantee it. This is a personal project and for legal purposes, please use it.
+
+# Script execution training?
+First, download the Locky.py file from my GitHub page. In the second step, you need to run your cmd with Run as administrator mode. Make sure it is in this mode, otherwise it will not work. In the next step, you need to go to the path where the Locky.py file is located. After that, you need to have Python installed on your operating system, and then enter the following commands in the same file path.
+
+```
+pip install pyinstaller
+```
+```
+pyinstaller --noconfirm --onefile --windowed --uac-admin --name="SystemLock" Locky.py
+```
+In the SystemLock section, you need to enter the name of your program and then press Enter to start the tool. This will take a few minutes, so grab a coffee and be patient until the job is done.
+
+After completing a file with the same name you have chosen with the .exe extension, it gives you the tool to send it to the victim, and the victim must run it in Run as administrator mode. If the victim does not run it in this mode and double-clicks on the file, there is no need to worry, the program itself will take Administrator access to run it (:
+
+# A screenshot of how the program works
