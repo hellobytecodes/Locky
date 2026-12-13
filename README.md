@@ -16,3 +16,4 @@ After completing a file with the same name you have chosen with the .exe extensi
 
 # A screenshot of how the program works
 ![Lock Screen Preview](Locky.png)
+Good By 👋♥️
